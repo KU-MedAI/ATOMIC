@@ -1,3 +1,5 @@
+![logo](https://github.com/user-attachments/assets/8aa2c125-0944-47ca-be32-3c49f887ba2b)
+
 <h1 align="center">ATOMIC: A graph attention neural network for ATOpic dermatitis prediction on human gut MICrobiome</h1>
 <p align="center">
 	  <a href="https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1670993/abstract"> <img alt="License" src="https://img.shields.io/static/v1?label=Accept&message=Front.Immunol&color=green"></a>
